@@ -144,7 +144,7 @@ const SPREADSHEET_IDS = val('--spreadsheet-id')
     ? [val('--spreadsheet-id')]
     : [
         '1H5s2gpr_tM4sWYAB_j9Tg3w1ohiUNlmmeZoQPLWpjSU',
-        '1lZuCrQ9vy64LEkHAwZe8W16__E-tFIKLxcxHITHA0EM',
+        '1mmWI0Jg9HGdpYMro0LmZv5LUeAZ13Qs-v_Qt8LGIFxg',
     ];
 
 const ROLLING_YEAR = has('--rolling-year');
