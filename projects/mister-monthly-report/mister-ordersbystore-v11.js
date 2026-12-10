@@ -31,7 +31,7 @@ const currentYear = currentDate.getFullYear();
 
 // Adjust these filename patterns to match your actual export/report naming
 const inputPath = path.join(fullPathToInput, `MCW_Monthly_Report_${currentMonth}_RAW-withinactive-withShipCompany+Address.xlsx`);
-const outputPath = path.join(fullPathToOutput, `MCW_Monthly_Report_${currentMonth}${currentYear}_grouped-user-address-sort-demo.xlsx`);
+const outputPath = path.join(fullPathToOutput, `MCW_Monthly_Report_${currentMonth}${currentYear}_grouped-user-address-sort.xlsx`);
 
 // Which Ship Company tab to include (all other tabs are unaffected):
 //   true  = detailed "Purchasers by Store" tab (dropdowns listing each purchaser)

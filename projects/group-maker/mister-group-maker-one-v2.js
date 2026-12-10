@@ -1,6 +1,6 @@
-const groupName = ["1032-Archibald", "2632-Elyson"];
-const storeNum = ["1032", "2632"];
-const ccNum = ["830", "805"];
+const groupName = ["2563-Lathrop"];
+const storeNum = ["2563"];
+const ccNum = ["830"];
 
 
 
