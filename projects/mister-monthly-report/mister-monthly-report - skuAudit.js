@@ -12,7 +12,7 @@ currentDate.setMonth(currentDate.getMonth() - 1); // Go back one month
 const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const currentMonth = monthNames[currentDate.getMonth()];
 const currentYear = currentDate.getFullYear();
-const rangeSpecified = "2025-toDate";
+const rangeSpecified = "2026-toDate";
 
 
 // Define the file paths
@@ -253,8 +253,8 @@ function processCostCenter(value) {
 const skuSets = [
    
     {
-        groupName: "Frames+Parts",
-        skus: ["11014", "11006", "11005", "11003", "11008"]
+        groupName: "26018",
+        skus: ["26018"]
     }
     // Add more sets as needed
 ];
