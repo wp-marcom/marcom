@@ -81,6 +81,11 @@ nav[aria-label="breadcrumbs"] {
   margin-top: 2rem !important;
 }
 
+/* Hide "Status: Work In progress" */
+.order-details-card-body > p:nth-child(6) {
+  display: none;
+}
+
 /* Option 1: Adjust product image container to keep thumbnail sized proportionally but not giant */
 .product-image-container {
   display: flex;
