@@ -28,6 +28,11 @@ body {
   color: var(--primary-color);
 }
 
+/* Hide "Status: Work In progress" */
+.order-details-card-body > p:nth-child(6) {
+  display: none;
+}
+
 /* Background image */
 body {
   background: url("") repeat; /* Replace with your actual image URL */
